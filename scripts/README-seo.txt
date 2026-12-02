@@ -1,11 +1,18 @@
 MENAGEUP — PUBLICATION DE PAGES DE PRESTATION
 
 PAGES LOCALES AUTOUR DE TOURNAN — LOT DU 2 DECEMBRE 2026
-Les 25 contenus individualisés sont dans content/local-town-pages.json.
+Les 135 contenus sont dans content/local-town-pages.json. Le périmètre a été
+élargi à toutes les communes à la demande d'Enzo, sans seuil de population.
 Leur sélection géographique officielle (centres des communes, rayon de 20 km
-à vol d'oiseau, population retournée > 10 000 habitants) est documentée dans
+à vol d'oiseau, départements 77/91/93/94 vérifiés) est documentée dans
 content/ciblage-tournan-20km.json. Ce n'est pas une distance routière ni une
-limite commerciale absolue. Tournan conserve sa page même sous ce seuil.
+limite commerciale absolue. Tournan conserve sa page complète existante.
+Les villes de plus de 10 000 habitants apparaissent d'abord dans le répertoire,
+puis les autres par proximité. Toutes les pages restent accessibles sans JS.
+La recherche porte sur les noms et tous les codes postaux ; l'affichage par
+lots de 18 évite une liste interminable sur téléphone. Aucun avis n'est modifié.
+select_towns.py permet de refaire le recensement officiel ; relire les contenus
+avant de reconstruire si la liste des communes a changé.
 Chaque texte conserve son repère local sourcé, sa question pratique et ses
 consignes de préparation. Aucun cas client n'est déplacé dans une autre ville.
 Les visuels de prestations portent une légende d'illustration ; les preuves

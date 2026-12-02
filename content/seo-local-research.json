@@ -1,0 +1,27 @@
+{
+  "checked_on": "2026-12-02",
+  "scope": "Toutes les communes dont le centre est à 20 km maximum à vol d’oiseau de Tournan-en-Brie. Priorité d’affichage aux communes de plus de 10 000 habitants.",
+  "communes": 135,
+  "departments": {
+    "77": 117,
+    "91": 3,
+    "93": 2,
+    "94": 13
+  },
+  "geography_source": "https://geo.api.gouv.fr/decoupage-administratif/communes",
+  "keyword_sample": {
+    "provider": "Semrush",
+    "database": "fr",
+    "data": "Keyword;Search Volume;Keyword Difficulty Index;Intent\nentreprise de nettoyage seine et marne;20;0;\nménage tournan en brie;0;0;\nnettoyage roissy en brie;0;0;\nnettoyage fin de chantier 77;0;0;\nnettoyage copropriété 77;40;0;\ndébarras maison seine et marne;0;0;\n",
+    "report_url": "https://www.semrush.com/analytics/keywordoverview/?db=fr&export_columns=keyword%2Cvolume%2Ckeyword_difficulty%2Cintent&q=entreprise+de+nettoyage+seine+et+marne%3Bnettoyage+tournan+en+brie%3Bm%C3%A9nage+tournan+en+brie%3Bnettoyage+serris%3Bnettoyage+ozoir+la+ferri%C3%A8re%3Bnettoyage+pontault+combault%3Bnettoyage+roissy+en+brie%3Bnettoyage+bussy+saint+georges%3Bnettoyage+fontenay+tr%C3%A9signy%3Bnettoyage+gretz+armainvilliers%3Bnettoyage+vitres+seine+et+marne%3Bnettoyage+fin+de+chantier+77%3Bnettoyage+copropri%C3%A9t%C3%A9+77%3Bd%C3%A9barras+maison+seine+et+marne",
+    "interpretation": "Échantillon exploratoire. Les termes absents et les volumes nuls ne prouvent pas l’absence de demandes. Aucune estimation de trafic ou garantie de position par commune n’est déduite de ce rapport."
+  },
+  "publication": "Aperçu local ; aucune publication ni indexation revendiquée.",
+  "content_rules": [
+    "Une question pratique rédigée pour chaque nouvelle page ; les thèmes illustrent des demandes possibles, pas un profil supposé des habitants.",
+    "Les secteurs d’activité et informations locales affirmés citent une source officielle.",
+    "Les réalisations photographiques conservent leur commune réelle : Châtres ou Pontault-Combault.",
+    "Aucune agence locale, réalisation, avis ou volume de recherches inventé.",
+    "Tournan conserve son dossier existant ; les pages sont reliées au répertoire et à leur demande de devis."
+  ]
+}

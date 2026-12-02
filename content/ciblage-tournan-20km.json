@@ -1,7 +1,7 @@
 {
   "checked_on": "2026-12-02",
   "source": "https://geo.api.gouv.fr/decoupage-administratif/communes",
-  "method": "Population supérieure à 10 000 habitants et distance à vol d’oiseau entre les centres géographiques des communes, rayon de 20 km depuis Tournan-en-Brie. Population retournée par l’API officielle au jour de consultation.",
+  "method": "Toutes les communes dont le centre géographique se trouve à 20 km maximum à vol d’oiseau du centre de Tournan-en-Brie, sans seuil de population. Départements limitrophes vérifiés : 77, 91, 93, 94.",
   "centre": {
     "nom": "Tournan-en-Brie",
     "code": "77470",
@@ -19,6 +19,182 @@
   },
   "communes": [
     {
+      "nom": "Tournan-en-Brie",
+      "code": "77470",
+      "population": 8274,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7769,
+          48.741
+        ]
+      },
+      "codesPostaux": [
+        "77220"
+      ],
+      "distance_km": 0.0
+    },
+    {
+      "nom": "Gretz-Armainvilliers",
+      "code": "77215",
+      "population": 8825,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7272,
+          48.7536
+        ]
+      },
+      "codesPostaux": [
+        "77220"
+      ],
+      "distance_km": 3.9
+    },
+    {
+      "nom": "Les Chapelles-Bourbon",
+      "code": "77091",
+      "population": 459,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8352,
+          48.7443
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 4.29
+    },
+    {
+      "nom": "Presles-en-Brie",
+      "code": "77377",
+      "population": 2369,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7407,
+          48.7106
+        ]
+      },
+      "codesPostaux": [
+        "77220"
+      ],
+      "distance_km": 4.3
+    },
+    {
+      "nom": "Favières",
+      "code": "77177",
+      "population": 1316,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7702,
+          48.782
+        ]
+      },
+      "codesPostaux": [
+        "77220"
+      ],
+      "distance_km": 4.59
+    },
+    {
+      "nom": "Châtres",
+      "code": "77104",
+      "population": 714,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8166,
+          48.7066
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 4.81
+    },
+    {
+      "nom": "Liverdy-en-Brie",
+      "code": "77254",
+      "population": 1410,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7797,
+          48.6957
+        ]
+      },
+      "codesPostaux": [
+        "77220"
+      ],
+      "distance_km": 5.04
+    },
+    {
+      "nom": "Neufmoutiers-en-Brie",
+      "code": "77336",
+      "population": 1338,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8294,
+          48.773
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 5.24
+    },
+    {
+      "nom": "La Houssaye-en-Brie",
+      "code": "77229",
+      "population": 1731,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8696,
+          48.757
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 7.03
+    },
+    {
+      "nom": "Courquetaine",
+      "code": "77136",
+      "population": 184,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7477,
+          48.6796
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 7.16
+    },
+    {
+      "nom": "Chevry-Cossigny",
+      "code": "77114",
+      "population": 4075,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6747,
+          48.7209
+        ]
+      },
+      "codesPostaux": [
+        "77173"
+      ],
+      "distance_km": 7.82
+    },
+    {
       "nom": "Ozoir-la-Ferrière",
       "code": "77350",
       "population": 21238,
@@ -33,6 +209,182 @@
         "77330"
       ],
       "distance_km": 7.84
+    },
+    {
+      "nom": "Pontcarré",
+      "code": "77374",
+      "population": 2136,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.706,
+          48.7954
+        ]
+      },
+      "codesPostaux": [
+        "77135"
+      ],
+      "distance_km": 7.97
+    },
+    {
+      "nom": "Villeneuve-Saint-Denis",
+      "code": "77510",
+      "population": 1369,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7929,
+          48.8126
+        ]
+      },
+      "codesPostaux": [
+        "77174"
+      ],
+      "distance_km": 8.05
+    },
+    {
+      "nom": "Fontenay-Trésigny",
+      "code": "77192",
+      "population": 5994,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8667,
+          48.6989
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 8.08
+    },
+    {
+      "nom": "Marles-en-Brie",
+      "code": "77277",
+      "population": 1898,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8856,
+          48.7253
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 8.16
+    },
+    {
+      "nom": "Ozouer-le-Voulgis",
+      "code": "77352",
+      "population": 2050,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7754,
+          48.6652
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 8.43
+    },
+    {
+      "nom": "Coubert",
+      "code": "77127",
+      "population": 2005,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7074,
+          48.6782
+        ]
+      },
+      "codesPostaux": [
+        "77170"
+      ],
+      "distance_km": 8.65
+    },
+    {
+      "nom": "Villeneuve-le-Comte",
+      "code": "77508",
+      "population": 1872,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8391,
+          48.8112
+        ]
+      },
+      "codesPostaux": [
+        "77174"
+      ],
+      "distance_km": 9.04
+    },
+    {
+      "nom": "Solers",
+      "code": "77457",
+      "population": 1336,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7261,
+          48.6595
+        ]
+      },
+      "codesPostaux": [
+        "77111"
+      ],
+      "distance_km": 9.8
+    },
+    {
+      "nom": "Mortcerf",
+      "code": "77318",
+      "population": 1400,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.897,
+          48.78
+        ]
+      },
+      "codesPostaux": [
+        "77163"
+      ],
+      "distance_km": 9.81
+    },
+    {
+      "nom": "Grisy-Suisnes",
+      "code": "77217",
+      "population": 2948,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6801,
+          48.68
+        ]
+      },
+      "codesPostaux": [
+        "77166"
+      ],
+      "distance_km": 9.82
+    },
+    {
+      "nom": "Jossigny",
+      "code": "77237",
+      "population": 650,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7641,
+          48.8289
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 9.82
     },
     {
       "nom": "Roissy-en-Brie",
@@ -51,6 +403,70 @@
       "distance_km": 9.95
     },
     {
+      "nom": "Férolles-Attilly",
+      "code": "77180",
+      "population": 1248,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6413,
+          48.7342
+        ]
+      },
+      "codesPostaux": [
+        "77150"
+      ],
+      "distance_km": 9.97
+    },
+    {
+      "nom": "Chaumes-en-Brie",
+      "code": "77107",
+      "population": 3503,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8472,
+          48.6635
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 10.04
+    },
+    {
+      "nom": "Ferrières-en-Brie",
+      "code": "77181",
+      "population": 3932,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7046,
+          48.818
+        ]
+      },
+      "codesPostaux": [
+        "77164"
+      ],
+      "distance_km": 10.07
+    },
+    {
+      "nom": "Crèvecœur-en-Brie",
+      "code": "77144",
+      "population": 437,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9143,
+          48.7578
+        ]
+      },
+      "codesPostaux": [
+        "77610"
+      ],
+      "distance_km": 10.25
+    },
+    {
       "nom": "Bussy-Saint-Georges",
       "code": "77058",
       "population": 27498,
@@ -65,6 +481,38 @@
         "77600"
       ],
       "distance_km": 11.04
+    },
+    {
+      "nom": "Yèbles",
+      "code": "77534",
+      "population": 980,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7708,
+          48.6378
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 11.48
+    },
+    {
+      "nom": "Soignolles-en-Brie",
+      "code": "77455",
+      "population": 2021,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7108,
+          48.6465
+        ]
+      },
+      "codesPostaux": [
+        "77111"
+      ],
+      "distance_km": 11.57
     },
     {
       "nom": "Serris",
@@ -83,6 +531,182 @@
       "distance_km": 11.62
     },
     {
+      "nom": "Lésigny",
+      "code": "77249",
+      "population": 6923,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6182,
+          48.748
+        ]
+      },
+      "codesPostaux": [
+        "77150"
+      ],
+      "distance_km": 11.66
+    },
+    {
+      "nom": "Guignes",
+      "code": "77222",
+      "population": 4448,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8024,
+          48.6364
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 11.78
+    },
+    {
+      "nom": "Dammartin-sur-Tigeaux",
+      "code": "77154",
+      "population": 1280,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9016,
+          48.8086
+        ]
+      },
+      "codesPostaux": [
+        "77163"
+      ],
+      "distance_km": 11.83
+    },
+    {
+      "nom": "Collégien",
+      "code": "77121",
+      "population": 3354,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6758,
+          48.8249
+        ]
+      },
+      "codesPostaux": [
+        "77090"
+      ],
+      "distance_km": 11.91
+    },
+    {
+      "nom": "Argentières",
+      "code": "77007",
+      "population": 361,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8686,
+          48.6524
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 11.93
+    },
+    {
+      "nom": "Bailly-Romainvilliers",
+      "code": "77018",
+      "population": 6980,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8191,
+          48.845
+        ]
+      },
+      "codesPostaux": [
+        "77700"
+      ],
+      "distance_km": 11.97
+    },
+    {
+      "nom": "Croissy-Beaubourg",
+      "code": "77146",
+      "population": 2018,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6575,
+          48.8164
+        ]
+      },
+      "codesPostaux": [
+        "77183"
+      ],
+      "distance_km": 12.12
+    },
+    {
+      "nom": "Verneuil-l'Étang",
+      "code": "77493",
+      "population": 3223,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8295,
+          48.6367
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 12.22
+    },
+    {
+      "nom": "Courtomer",
+      "code": "77138",
+      "population": 591,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8978,
+          48.6595
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 12.68
+    },
+    {
+      "nom": "Tigeaux",
+      "code": "77466",
+      "population": 421,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8968,
+          48.8235
+        ]
+      },
+      "codesPostaux": [
+        "77163"
+      ],
+      "distance_km": 12.7
+    },
+    {
+      "nom": "Beauvoir",
+      "code": "77029",
+      "population": 185,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8669,
+          48.6432
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 12.72
+    },
+    {
       "nom": "Pontault-Combault",
       "code": "77373",
       "population": 39096,
@@ -97,6 +721,22 @@
         "77340"
       ],
       "distance_km": 12.83
+    },
+    {
+      "nom": "Guermantes",
+      "code": "77221",
+      "population": 1153,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7141,
+          48.8519
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 13.16
     },
     {
       "nom": "Brie-Comte-Robert",
@@ -115,6 +755,198 @@
       "distance_km": 13.27
     },
     {
+      "nom": "Chanteloup-en-Brie",
+      "code": "77085",
+      "population": 4130,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7399,
+          48.8581
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 13.3
+    },
+    {
+      "nom": "Lumigny-Nesles-Ormeaux",
+      "code": "77264",
+      "population": 1468,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9572,
+          48.7244
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 13.35
+    },
+    {
+      "nom": "Coutevroult",
+      "code": "77141",
+      "population": 1187,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8448,
+          48.8525
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 13.36
+    },
+    {
+      "nom": "Champdeuil",
+      "code": "77081",
+      "population": 739,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7316,
+          48.6223
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 13.61
+    },
+    {
+      "nom": "Bernay-Vilbert",
+      "code": "77031",
+      "population": 1005,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9353,
+          48.6772
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 13.62
+    },
+    {
+      "nom": "Voulangis",
+      "code": "77529",
+      "population": 1541,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.892,
+          48.8382
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 13.71
+    },
+    {
+      "nom": "Conches-sur-Gondoire",
+      "code": "77124",
+      "population": 1761,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7207,
+          48.8589
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 13.74
+    },
+    {
+      "nom": "Bussy-Saint-Martin",
+      "code": "77059",
+      "population": 738,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6783,
+          48.8463
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 13.76
+    },
+    {
+      "nom": "Servon",
+      "code": "77450",
+      "population": 3565,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5914,
+          48.7158
+        ]
+      },
+      "codesPostaux": [
+        "77170"
+      ],
+      "distance_km": 13.89
+    },
+    {
+      "nom": "Villiers-sur-Morin",
+      "code": "77521",
+      "population": 2083,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8679,
+          48.8506
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 13.89
+    },
+    {
+      "nom": "Évry-Grégy-sur-Yerre",
+      "code": "77175",
+      "population": 3321,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.641,
+          48.6531
+        ]
+      },
+      "codesPostaux": [
+        "77166"
+      ],
+      "distance_km": 13.96
+    },
+    {
+      "nom": "Hautefeuille",
+      "code": "77224",
+      "population": 253,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9638,
+          48.7663
+        ]
+      },
+      "codesPostaux": [
+        "77515"
+      ],
+      "distance_km": 13.99
+    },
+    {
       "nom": "Montévrain",
       "code": "77307",
       "population": 15687,
@@ -129,6 +961,54 @@
         "77144"
       ],
       "distance_km": 14.17
+    },
+    {
+      "nom": "Andrezel",
+      "code": "77004",
+      "population": 336,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8051,
+          48.6139
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 14.28
+    },
+    {
+      "nom": "Gouvernes",
+      "code": "77209",
+      "population": 1177,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6933,
+          48.8578
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 14.36
+    },
+    {
+      "nom": "Magny-le-Hongre",
+      "code": "77268",
+      "population": 9060,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8171,
+          48.8675
+        ]
+      },
+      "codesPostaux": [
+        "77700"
+      ],
+      "distance_km": 14.37
     },
     {
       "nom": "Lognes",
@@ -147,6 +1027,22 @@
       "distance_km": 14.46
     },
     {
+      "nom": "Chessy",
+      "code": "77111",
+      "population": 7771,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7697,
+          48.8718
+        ]
+      },
+      "codesPostaux": [
+        "77700"
+      ],
+      "distance_km": 14.55
+    },
+    {
       "nom": "La Queue-en-Brie",
       "code": "94060",
       "population": 12241,
@@ -161,6 +1057,134 @@
         "94510"
       ],
       "distance_km": 14.59
+    },
+    {
+      "nom": "Lissy",
+      "code": "77253",
+      "population": 352,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.703,
+          48.6185
+        ]
+      },
+      "codesPostaux": [
+        "77550"
+      ],
+      "distance_km": 14.66
+    },
+    {
+      "nom": "Santeny",
+      "code": "94070",
+      "population": 3913,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5771,
+          48.7362
+        ]
+      },
+      "codesPostaux": [
+        "94440"
+      ],
+      "distance_km": 14.66
+    },
+    {
+      "nom": "Émerainville",
+      "code": "77169",
+      "population": 7690,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.608,
+          48.8186
+        ]
+      },
+      "codesPostaux": [
+        "77184"
+      ],
+      "distance_km": 15.09
+    },
+    {
+      "nom": "Rozay-en-Brie",
+      "code": "77393",
+      "population": 2860,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9623,
+          48.6821
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 15.1
+    },
+    {
+      "nom": "Limoges-Fourches",
+      "code": "77252",
+      "population": 625,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6662,
+          48.6257
+        ]
+      },
+      "codesPostaux": [
+        "77550"
+      ],
+      "distance_km": 15.18
+    },
+    {
+      "nom": "Guérard",
+      "code": "77219",
+      "population": 2688,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9533,
+          48.8128
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 15.19
+    },
+    {
+      "nom": "Saint-Thibault-des-Vignes",
+      "code": "77438",
+      "population": 6831,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6792,
+          48.8628
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 15.32
+    },
+    {
+      "nom": "La Celle-sur-Morin",
+      "code": "77063",
+      "population": 1235,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9681,
+          48.799
+        ]
+      },
+      "codesPostaux": [
+        "77515"
+      ],
+      "distance_km": 15.43
     },
     {
       "nom": "Lagny-sur-Marne",
@@ -179,6 +1203,38 @@
       "distance_km": 15.46
     },
     {
+      "nom": "Pézarches",
+      "code": "77360",
+      "population": 410,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9896,
+          48.7462
+        ]
+      },
+      "codesPostaux": [
+        "77131"
+      ],
+      "distance_km": 15.61
+    },
+    {
+      "nom": "Saint-Germain-sur-Morin",
+      "code": "77413",
+      "population": 3902,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8428,
+          48.8745
+        ]
+      },
+      "codesPostaux": [
+        "77860"
+      ],
+      "distance_km": 15.61
+    },
+    {
       "nom": "Torcy",
       "code": "77468",
       "population": 22810,
@@ -193,6 +1249,70 @@
         "77200"
       ],
       "distance_km": 15.68
+    },
+    {
+      "nom": "Crisenoy",
+      "code": "77145",
+      "population": 611,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7476,
+          48.6006
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 15.76
+    },
+    {
+      "nom": "Coupvray",
+      "code": "77132",
+      "population": 3066,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7935,
+          48.8853
+        ]
+      },
+      "codesPostaux": [
+        "77700"
+      ],
+      "distance_km": 16.09
+    },
+    {
+      "nom": "Aubepierre-Ozouer-le-Repos",
+      "code": "77010",
+      "population": 984,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8951,
+          48.619
+        ]
+      },
+      "codesPostaux": [
+        "77720"
+      ],
+      "distance_km": 16.1
+    },
+    {
+      "nom": "Marolles-en-Brie",
+      "code": "94048",
+      "population": 4781,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5539,
+          48.7385
+        ]
+      },
+      "codesPostaux": [
+        "94440"
+      ],
+      "distance_km": 16.36
     },
     {
       "nom": "Noisiel",
@@ -227,6 +1347,182 @@
       "distance_km": 16.48
     },
     {
+      "nom": "Périgny",
+      "code": "94056",
+      "population": 2724,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.562,
+          48.6974
+        ]
+      },
+      "codesPostaux": [
+        "94520"
+      ],
+      "distance_km": 16.49
+    },
+    {
+      "nom": "Montry",
+      "code": "77315",
+      "population": 3945,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8227,
+          48.8866
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 16.53
+    },
+    {
+      "nom": "Noiseau",
+      "code": "94053",
+      "population": 4628,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.556,
+          48.7757
+        ]
+      },
+      "codesPostaux": [
+        "94880"
+      ],
+      "distance_km": 16.65
+    },
+    {
+      "nom": "Courpalay",
+      "code": "77135",
+      "population": 1610,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.955,
+          48.6456
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 16.83
+    },
+    {
+      "nom": "Couilly-Pont-aux-Dames",
+      "code": "77128",
+      "population": 2064,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8634,
+          48.8817
+        ]
+      },
+      "codesPostaux": [
+        "77860"
+      ],
+      "distance_km": 16.88
+    },
+    {
+      "nom": "Crécy-la-Chapelle",
+      "code": "77142",
+      "population": 4973,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9246,
+          48.8583
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 16.95
+    },
+    {
+      "nom": "Fouju",
+      "code": "77195",
+      "population": 655,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7628,
+          48.5878
+        ]
+      },
+      "codesPostaux": [
+        "77390"
+      ],
+      "distance_km": 17.07
+    },
+    {
+      "nom": "Dampmart",
+      "code": "77155",
+      "population": 3677,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7465,
+          48.8935
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 17.1
+    },
+    {
+      "nom": "Varennes-Jarcy",
+      "code": "91631",
+      "population": 2465,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5631,
+          48.6793
+        ]
+      },
+      "codesPostaux": [
+        "91480"
+      ],
+      "distance_km": 17.12
+    },
+    {
+      "nom": "Faremoutiers",
+      "code": "77176",
+      "population": 3057,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0038,
+          48.7787
+        ]
+      },
+      "codesPostaux": [
+        "77515"
+      ],
+      "distance_km": 17.15
+    },
+    {
+      "nom": "Chalifert",
+      "code": "77075",
+      "population": 1584,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7737,
+          48.8959
+        ]
+      },
+      "codesPostaux": [
+        "77144"
+      ],
+      "distance_km": 17.23
+    },
+    {
       "nom": "Combs-la-Ville",
       "code": "77122",
       "population": 23350,
@@ -243,6 +1539,38 @@
       "distance_km": 17.23
     },
     {
+      "nom": "Mandres-les-Roses",
+      "code": "94047",
+      "population": 4922,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5477,
+          48.7068
+        ]
+      },
+      "codesPostaux": [
+        "94520"
+      ],
+      "distance_km": 17.24
+    },
+    {
+      "nom": "Champeaux",
+      "code": "77082",
+      "population": 810,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8181,
+          48.5869
+        ]
+      },
+      "codesPostaux": [
+        "77720"
+      ],
+      "distance_km": 17.4
+    },
+    {
       "nom": "Thorigny-sur-Marne",
       "code": "77464",
       "population": 10440,
@@ -257,6 +1585,70 @@
         "77400"
       ],
       "distance_km": 17.54
+    },
+    {
+      "nom": "Saint-Germain-Laxis",
+      "code": "77410",
+      "population": 742,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7046,
+          48.5895
+        ]
+      },
+      "codesPostaux": [
+        "77950"
+      ],
+      "distance_km": 17.66
+    },
+    {
+      "nom": "Mormant",
+      "code": "77317",
+      "population": 5282,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8772,
+          48.596
+        ]
+      },
+      "codesPostaux": [
+        "77720"
+      ],
+      "distance_km": 17.73
+    },
+    {
+      "nom": "Montereau-sur-le-Jard",
+      "code": "77306",
+      "population": 499,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6728,
+          48.5969
+        ]
+      },
+      "codesPostaux": [
+        "77950"
+      ],
+      "distance_km": 17.75
+    },
+    {
+      "nom": "Pomponne",
+      "code": "77372",
+      "population": 4215,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6776,
+          48.887
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 17.79
     },
     {
       "nom": "Vaires-sur-Marne",
@@ -307,6 +1699,38 @@
       "distance_km": 17.95
     },
     {
+      "nom": "Esbly",
+      "code": "77171",
+      "population": 6072,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8123,
+          48.9011
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 17.99
+    },
+    {
+      "nom": "Condé-Sainte-Libiaire",
+      "code": "77125",
+      "population": 1500,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8365,
+          48.8982
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 18.02
+    },
+    {
       "nom": "Villecresnes",
       "code": "94075",
       "population": 11647,
@@ -355,6 +1779,22 @@
       "distance_km": 18.31
     },
     {
+      "nom": "Bouleurs",
+      "code": "77047",
+      "population": 1743,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9102,
+          48.8816
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 18.43
+    },
+    {
       "nom": "Boissy-Saint-Léger",
       "code": "94004",
       "population": 17325,
@@ -387,6 +1827,134 @@
       "distance_km": 18.55
     },
     {
+      "nom": "Réau",
+      "code": "77384",
+      "population": 2127,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6249,
+          48.6077
+        ]
+      },
+      "codesPostaux": [
+        "77550"
+      ],
+      "distance_km": 18.55
+    },
+    {
+      "nom": "Boussy-Saint-Antoine",
+      "code": "91097",
+      "population": 8097,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5354,
+          48.6893
+        ]
+      },
+      "codesPostaux": [
+        "91800"
+      ],
+      "distance_km": 18.63
+    },
+    {
+      "nom": "Touquin",
+      "code": "77469",
+      "population": 1253,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0308,
+          48.7317
+        ]
+      },
+      "codesPostaux": [
+        "77131"
+      ],
+      "distance_km": 18.65
+    },
+    {
+      "nom": "La Chapelle-Iger",
+      "code": "77087",
+      "population": 191,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9943,
+          48.6519
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 18.78
+    },
+    {
+      "nom": "Voinsles",
+      "code": "77527",
+      "population": 580,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0176,
+          48.6809
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 18.88
+    },
+    {
+      "nom": "Pommeuse",
+      "code": "77371",
+      "population": 3049,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0077,
+          48.8169
+        ]
+      },
+      "codesPostaux": [
+        "77515"
+      ],
+      "distance_km": 18.9
+    },
+    {
+      "nom": "Quincy-Voisins",
+      "code": "77382",
+      "population": 5547,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8765,
+          48.8982
+        ]
+      },
+      "codesPostaux": [
+        "77860"
+      ],
+      "distance_km": 18.94
+    },
+    {
+      "nom": "Carnetin",
+      "code": "77062",
+      "population": 461,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6997,
+          48.9041
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 19.0
+    },
+    {
       "nom": "Noisy-le-Grand",
       "code": "93051",
       "population": 72978,
@@ -403,6 +1971,22 @@
       "distance_km": 19.13
     },
     {
+      "nom": "Brou-sur-Chantereine",
+      "code": "77055",
+      "population": 5196,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6394,
+          48.8891
+        ]
+      },
+      "codesPostaux": [
+        "77177"
+      ],
+      "distance_km": 19.3
+    },
+    {
       "nom": "Villiers-sur-Marne",
       "code": "94079",
       "population": 33162,
@@ -417,6 +2001,182 @@
         "94350"
       ],
       "distance_km": 19.34
+    },
+    {
+      "nom": "Saint-Augustin",
+      "code": "77400",
+      "population": 1888,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0327,
+          48.7869
+        ]
+      },
+      "codesPostaux": [
+        "77515"
+      ],
+      "distance_km": 19.43
+    },
+    {
+      "nom": "Jablines",
+      "code": "77234",
+      "population": 647,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7606,
+          48.9157
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 19.46
+    },
+    {
+      "nom": "Mauperthuis",
+      "code": "77281",
+      "population": 495,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.0386,
+          48.7709
+        ]
+      },
+      "codesPostaux": [
+        "77120"
+      ],
+      "distance_km": 19.47
+    },
+    {
+      "nom": "Quiers",
+      "code": "77381",
+      "population": 650,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9611,
+          48.6144
+        ]
+      },
+      "codesPostaux": [
+        "77720"
+      ],
+      "distance_km": 19.52
+    },
+    {
+      "nom": "Le Plessis-Feu-Aussoux",
+      "code": "77365",
+      "population": 597,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          3.04,
+          48.713
+        ]
+      },
+      "codesPostaux": [
+        "77540"
+      ],
+      "distance_km": 19.55
+    },
+    {
+      "nom": "Lesches",
+      "code": "77248",
+      "population": 763,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7917,
+          48.9173
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 19.63
+    },
+    {
+      "nom": "Gournay-sur-Marne",
+      "code": "93033",
+      "population": 7320,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5761,
+          48.8607
+        ]
+      },
+      "codesPostaux": [
+        "93460"
+      ],
+      "distance_km": 19.84
+    },
+    {
+      "nom": "Coulommes",
+      "code": "77130",
+      "population": 542,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.9251,
+          48.8908
+        ]
+      },
+      "codesPostaux": [
+        "77580"
+      ],
+      "distance_km": 19.88
+    },
+    {
+      "nom": "Isles-lès-Villenoy",
+      "code": "77232",
+      "population": 1129,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.8285,
+          48.9167
+        ]
+      },
+      "codesPostaux": [
+        "77450"
+      ],
+      "distance_km": 19.9
+    },
+    {
+      "nom": "Moisenay",
+      "code": "77295",
+      "population": 1362,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7389,
+          48.5636
+        ]
+      },
+      "codesPostaux": [
+        "77950"
+      ],
+      "distance_km": 19.92
+    },
+    {
+      "nom": "Quincy-sous-Sénart",
+      "code": "91514",
+      "population": 9477,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5259,
+          48.6722
+        ]
+      },
+      "codesPostaux": [
+        "91480"
+      ],
+      "distance_km": 19.94
     }
   ]
 }
