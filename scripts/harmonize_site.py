@@ -8,8 +8,9 @@ Run after any build script that regenerates pages:  python scripts/harmonize_sit
 The script is idempotent: running it twice gives the same result.
 """
 import re
+import json
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP_DIRS = {'.git', '.claude', 'node_modules', 'scripts', 'content', 'assets'}
@@ -42,6 +43,13 @@ def home_networks():
 
 def header(path):
     devis = '/?source=' + quote(path, safe='') + '#devis'
+    town_file = ROOT / 'content/local-town-pages.json'
+    geography_file = ROOT / 'content/ciblage-tournan-20km.json'
+    if town_file.is_file() and geography_file.is_file():
+        town = next((p for p in json.loads(town_file.read_text(encoding='utf-8')) if path == '/nettoyage-' + p['slug'] + '/'), None)
+        if town:
+            city = next(c['nom'] for c in json.loads(geography_file.read_text(encoding='utf-8'))['communes'] if c['code'] == town['code'])
+            devis = '/?' + urlencode({'ville': city, 'source': path}) + '#devis'
     links = ''.join(f'<a href="{href}">{label}{CHEVRON}</a>' for href, label in MENU)
     return ('<header class="mu-header" data-mu-header><div class="mu-in">'
             f'<div class="mu-left"><a class="mu-btn mu-devis" href="{devis}">Devis gratuit</a></div>'

@@ -13,6 +13,7 @@ from PIL import Image
 
 from build_guides import document, breadcrumbs, esc
 from seo_shared import with_sector_navigation
+from harmonize_site import harmonize, home_networks
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://menageup.fr'
@@ -59,7 +60,7 @@ def partners_page(partners):
     cards = ''.join(f'<li class="partners-gallery-card partners-gallery-card--{esc(p["id"])}"><div class="partners-gallery-logo' + (' partners-gallery-logo--dark' if p['background'] == 'dark' else '') + f'">{logo(p)}</div><h2>{esc(p["name"])}</h2><p>{esc(p["sector"])}</p></li>' for p in partners)
     cta = '/?service=autre&amp;audience=ent&amp;source=%2Fils-nous-font-confiance%2F#devis'
     body = breadcrumbs([('Accueil', '/'), ('Ils nous font confiance', PATH)]) + f'''
-<main id="contenu"><section class="wrap partners-intro"><div><p class="eyebrow">MénageUp · Nos partenaires</p><h1>Ils nous font confiance.</h1><p class="intro">Des professionnels du bâtiment, de l’immobilier et de la restauration à nos côtés. Découvrez les partenaires avec lesquels nous collaborons.</p></div><aside class="partners-aside"><p class="eyebrow">Une relation qui se construit</p><h2>Du premier échange<br>au résultat.</h2><p>Un besoin bien compris, une intervention organisée et un suivi clair : c’est ainsi que nous travaillons avec nos clients et nos partenaires.</p></aside></section>
+<main id="contenu"><section class="wrap partners-intro"><div><p class="eyebrow">MénageUp · Nos partenaires</p><h1>Ils nous font confiance.</h1><p class="intro">Des professionnels du bâtiment, de l’immobilier, de la restauration et de l’hébergement à nos côtés. Découvrez les partenaires avec lesquels nous collaborons.</p></div><aside class="partners-aside"><p class="eyebrow">Une relation qui se construit</p><h2>Du premier échange<br>au résultat.</h2><p>Un besoin bien compris, une intervention organisée et un suivi clair : c’est ainsi que nous travaillons avec nos clients et nos partenaires.</p></aside></section>
 <section class="wrap partners-gallery" aria-label="Les partenaires présentés par MénageUp"><ul class="partners-gallery-grid">{cards}</ul></section>
 <section class="partners-editorial"><div class="wrap"><div class="partners-editorial-heading"><p class="eyebrow">Des métiers différents, une même attention</p><h2>Des lieux propres.<br>Des projets qui avancent.</h2><p>Nos collaborations réunissent plusieurs univers professionnels. Pour chaque demande, nous clarifions les espaces concernés, les accès et les tâches attendues avant de préparer le devis. Voici les besoins auxquels nos prestations peuvent répondre.</p></div><div class="partners-sectors">
 <article class="partners-sector"><p class="eyebrow">Bâtiment</p><h3>Accompagner les étapes du chantier.</h3><p>Entretien de base vie, enlèvement d’encombrants ou nettoyage après travaux : chaque opération est distinguée pour préparer les moyens et le passage des équipes.</p><a href="/nettoyage-fin-de-chantier-77/">Le nettoyage après travaux ↗</a></article>
@@ -77,7 +78,7 @@ def partners_page(partners):
         page['mainEntity'] = {'@type': 'ItemList', 'name': 'Partenaires de MénageUp', 'numberOfItems': len(partners), 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': p['name'], 'image': DOMAIN + '/' + p['logo']} for i, p in enumerate(partners)]}
         return '<script type="application/ld+json">' + json.dumps(graph, ensure_ascii=False).replace('</', '<\\/') + '</script>'
     html = re.sub(r'<script type="application/ld\+json">(.*?)</script>', schema, html, count=1, flags=re.S)
-    return with_sector_navigation(html, PATH)
+    return harmonize(with_sector_navigation(html, PATH), PATH, home_networks())
 
 
 def main():

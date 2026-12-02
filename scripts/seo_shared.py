@@ -27,7 +27,7 @@ def reviewed_copy(html):
 
 def shop_context_link(html, path):
     """Add one link in the existing shop discussion, outside enclosing anchors."""
-    if path not in SHOP_PAGES or 'href="/nettoyage-commerces-77/"' in html:
+    if path not in SHOP_PAGES or 'href="/nettoyage-commerces-77/"' in html or 'class="town-page ' in html:
         return html
     start = html.find('<body')
     end = html.find('<footer', start)

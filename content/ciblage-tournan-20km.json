@@ -1,0 +1,422 @@
+{
+  "checked_on": "2026-12-02",
+  "source": "https://geo.api.gouv.fr/decoupage-administratif/communes",
+  "method": "Population supérieure à 10 000 habitants et distance à vol d’oiseau entre les centres géographiques des communes, rayon de 20 km depuis Tournan-en-Brie. Population retournée par l’API officielle au jour de consultation.",
+  "centre": {
+    "nom": "Tournan-en-Brie",
+    "code": "77470",
+    "population": 8274,
+    "centre": {
+      "type": "Point",
+      "coordinates": [
+        2.7769,
+        48.741
+      ]
+    },
+    "codesPostaux": [
+      "77220"
+    ]
+  },
+  "communes": [
+    {
+      "nom": "Ozoir-la-Ferrière",
+      "code": "77350",
+      "population": 21238,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6753,
+          48.7631
+        ]
+      },
+      "codesPostaux": [
+        "77330"
+      ],
+      "distance_km": 7.84
+    },
+    {
+      "nom": "Roissy-en-Brie",
+      "code": "77390",
+      "population": 23229,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6647,
+          48.7913
+        ]
+      },
+      "codesPostaux": [
+        "77680"
+      ],
+      "distance_km": 9.95
+    },
+    {
+      "nom": "Bussy-Saint-Georges",
+      "code": "77058",
+      "population": 27498,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7091,
+          48.8297
+        ]
+      },
+      "codesPostaux": [
+        "77600"
+      ],
+      "distance_km": 11.04
+    },
+    {
+      "nom": "Serris",
+      "code": "77449",
+      "population": 10326,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7873,
+          48.8453
+        ]
+      },
+      "codesPostaux": [
+        "77700"
+      ],
+      "distance_km": 11.62
+    },
+    {
+      "nom": "Pontault-Combault",
+      "code": "77373",
+      "population": 39096,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6173,
+          48.7885
+        ]
+      },
+      "codesPostaux": [
+        "77340"
+      ],
+      "distance_km": 12.83
+    },
+    {
+      "nom": "Brie-Comte-Robert",
+      "code": "77053",
+      "population": 19003,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6131,
+          48.6904
+        ]
+      },
+      "codesPostaux": [
+        "77170"
+      ],
+      "distance_km": 13.27
+    },
+    {
+      "nom": "Montévrain",
+      "code": "77307",
+      "population": 15687,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7511,
+          48.8673
+        ]
+      },
+      "codesPostaux": [
+        "77144"
+      ],
+      "distance_km": 14.17
+    },
+    {
+      "nom": "Lognes",
+      "code": "77258",
+      "population": 15074,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6366,
+          48.8325
+        ]
+      },
+      "codesPostaux": [
+        "77185"
+      ],
+      "distance_km": 14.46
+    },
+    {
+      "nom": "La Queue-en-Brie",
+      "code": "94060",
+      "population": 12241,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5855,
+          48.7769
+        ]
+      },
+      "codesPostaux": [
+        "94510"
+      ],
+      "distance_km": 14.59
+    },
+    {
+      "nom": "Lagny-sur-Marne",
+      "code": "77243",
+      "population": 21461,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7045,
+          48.8716
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 15.46
+    },
+    {
+      "nom": "Torcy",
+      "code": "77468",
+      "population": 22810,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6476,
+          48.8534
+        ]
+      },
+      "codesPostaux": [
+        "77200"
+      ],
+      "distance_km": 15.68
+    },
+    {
+      "nom": "Noisiel",
+      "code": "77337",
+      "population": 16053,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6187,
+          48.8461
+        ]
+      },
+      "codesPostaux": [
+        "77186"
+      ],
+      "distance_km": 16.46
+    },
+    {
+      "nom": "Le Plessis-Trévise",
+      "code": "94059",
+      "population": 21112,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5763,
+          48.808
+        ]
+      },
+      "codesPostaux": [
+        "94420"
+      ],
+      "distance_km": 16.48
+    },
+    {
+      "nom": "Combs-la-Ville",
+      "code": "77122",
+      "population": 23350,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5765,
+          48.6602
+        ]
+      },
+      "codesPostaux": [
+        "77380"
+      ],
+      "distance_km": 17.23
+    },
+    {
+      "nom": "Thorigny-sur-Marne",
+      "code": "77464",
+      "population": 10440,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.7117,
+          48.8928
+        ]
+      },
+      "codesPostaux": [
+        "77400"
+      ],
+      "distance_km": 17.54
+    },
+    {
+      "nom": "Vaires-sur-Marne",
+      "code": "77479",
+      "population": 13931,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.6332,
+          48.8703
+        ]
+      },
+      "codesPostaux": [
+        "77360"
+      ],
+      "distance_km": 17.82
+    },
+    {
+      "nom": "Sucy-en-Brie",
+      "code": "94071",
+      "population": 27764,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5374,
+          48.7688
+        ]
+      },
+      "codesPostaux": [
+        "94370"
+      ],
+      "distance_km": 17.83
+    },
+    {
+      "nom": "Champs-sur-Marne",
+      "code": "77083",
+      "population": 27451,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.594,
+          48.8485
+        ]
+      },
+      "codesPostaux": [
+        "77420"
+      ],
+      "distance_km": 17.95
+    },
+    {
+      "nom": "Villecresnes",
+      "code": "94075",
+      "population": 11647,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5328,
+          48.7221
+        ]
+      },
+      "codesPostaux": [
+        "94440"
+      ],
+      "distance_km": 18.03
+    },
+    {
+      "nom": "Chennevières-sur-Marne",
+      "code": "94019",
+      "population": 18710,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5443,
+          48.7951
+        ]
+      },
+      "codesPostaux": [
+        "94430"
+      ],
+      "distance_km": 18.08
+    },
+    {
+      "nom": "Ormesson-sur-Marne",
+      "code": "94055",
+      "population": 10977,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5371,
+          48.7873
+        ]
+      },
+      "codesPostaux": [
+        "94490"
+      ],
+      "distance_km": 18.31
+    },
+    {
+      "nom": "Boissy-Saint-Léger",
+      "code": "94004",
+      "population": 17325,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5251,
+          48.7453
+        ]
+      },
+      "codesPostaux": [
+        "94470"
+      ],
+      "distance_km": 18.47
+    },
+    {
+      "nom": "Moissy-Cramayel",
+      "code": "77296",
+      "population": 18511,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5958,
+          48.6247
+        ]
+      },
+      "codesPostaux": [
+        "77550"
+      ],
+      "distance_km": 18.55
+    },
+    {
+      "nom": "Noisy-le-Grand",
+      "code": "93051",
+      "population": 72978,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.556,
+          48.8327
+        ]
+      },
+      "codesPostaux": [
+        "93160"
+      ],
+      "distance_km": 19.13
+    },
+    {
+      "nom": "Villiers-sur-Marne",
+      "code": "94079",
+      "population": 33162,
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          2.5482,
+          48.8278
+        ]
+      },
+      "codesPostaux": [
+        "94350"
+      ],
+      "distance_km": 19.34
+    }
+  ]
+}

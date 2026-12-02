@@ -1,5 +1,30 @@
 MENAGEUP — PUBLICATION DE PAGES DE PRESTATION
 
+PAGES LOCALES AUTOUR DE TOURNAN — LOT DU 2 DECEMBRE 2026
+Les 25 contenus individualisés sont dans content/local-town-pages.json.
+Leur sélection géographique officielle (centres des communes, rayon de 20 km
+à vol d'oiseau, population retournée > 10 000 habitants) est documentée dans
+content/ciblage-tournan-20km.json. Ce n'est pas une distance routière ni une
+limite commerciale absolue. Tournan conserve sa page même sous ce seuil.
+Chaque texte conserve son repère local sourcé, sa question pratique et ses
+consignes de préparation. Aucun cas client n'est déplacé dans une autre ville.
+Les visuels de prestations portent une légende d'illustration ; les preuves
+photographiques renvoient à leur réalisation à Châtres ou Pontault-Combault.
+
+Ordre pour ce lot :
+  python scripts/build_local_pages.py
+  python scripts/build_town_pages.py
+  python scripts/build_partners.py
+  python scripts/harmonize_site.py
+  python scripts/audit_site.py --output CHEMIN_EXTERIEUR_AU_SITE/audit.json
+Les boutons de devis conservent la ville et la page d'origine. Le répertoire
+/nettoyage-autour-tournan/ fonctionne aussi sans JavaScript ; la recherche et
+les filtres de département s'ajoutent lorsque JavaScript est disponible.
+Zaco Déco et Airbnb : logos fournis et relation confirmée par Enzo le 2 décembre.
+Les dates des avis sont explicitement reportées par Enzo ; elles sont inchangées.
+Rapports et captures du test local : C:/Users/ez/menageup-seo/2026-12-02/.
+Cet aperçu n'est pas une publication ; l'accord final du lot reste nécessaire.
+
 EN-TETE ET BAS DE PAGE COMMUNS
 Apres chaque script de build qui regenere des pages, executer :
   python scripts/harmonize_site.py

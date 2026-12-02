@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 
 from build_guides import document, image_tag, breadcrumbs, esc
 from seo_shared import with_sector_navigation
+from harmonize_site import harmonize, home_networks
 
 ROOT = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://menageup.fr'
@@ -28,11 +29,13 @@ def quote(path, service='autre', audience='part', city=''):
 
 
 def styled_document(title, description, path, image, alt, crumbs, body, cta):
+    callout = '<section class="wrap town-hub-callout"><h2>Votre projet autour de Tournan.</h2><p>Ozoir, Bussy, Serris, Pontault-Combault et les communes voisines : retrouvez les conseils utiles à votre lieu et à votre besoin.</p><a href="/nettoyage-autour-tournan/">Choisir ma ville et préparer mon intervention ↗</a></section>'
+    body = body.replace('<section class="project-cta">', callout + '<section class="project-cta">', 1)
     page = document(title, description, path, image, alt, crumbs, body, cta)
     page = page.replace(' aria-current="location"', '')
-    page = page.replace('</head>', '<link rel="stylesheet" href="/assets/local-seo.css">'
+    page = page.replace('</head>', '<link rel="stylesheet" href="/assets/towns.css"><link rel="stylesheet" href="/assets/local-seo.css">'
                         '<script defer src="/assets/communes-77.js"></script></head>')
-    return with_sector_navigation(page, path)
+    return harmonize(with_sector_navigation(page, path), path, home_networks())
 
 
 def tournan_page():
