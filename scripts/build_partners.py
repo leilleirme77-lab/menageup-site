@@ -33,7 +33,10 @@ def load_partners():
 
 
 def logo(partner):
-    return f'<div class="partner-logo"><img src="/{esc(partner["logo"])}" alt="{esc(partner["name"])}" width="{partner["width"]}" height="{partner["height"]}" loading="lazy" decoding="async"></div>'
+    image = f'<img src="/{esc(partner["logo"])}" alt="{esc(partner["name"])}" width="{partner["width"]}" height="{partner["height"]}" loading="lazy" decoding="async">'
+    if partner.get('display_fit') == 'circle':
+        image = f'<span class="partner-logo-disc">{image}</span>'
+    return f'<div class="partner-logo">{image}</div>'
 
 
 def arrow(direction='right'):

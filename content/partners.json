@@ -42,7 +42,8 @@
     "name": "Zaco Déco",
     "sector": "Partenaire MénageUp",
     "logo": "assets/partenaires/zaco-deco.png",
-    "background": "light"
+    "background": "light",
+    "display_fit": "circle"
   },
   {
     "id": "airbnb",
